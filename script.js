@@ -35,15 +35,15 @@ yesBtn.addEventListener("click", () => {
     noBtn.style.display = "none";
     document.querySelector("h1").style.display = "none";
 
-    // Create Valentine image with 100px gap on all sides
+    // Create Valentine image centered with full visibility
     const valentineImg = document.createElement("img");
-    valentineImg.src = "https://media1.tenor.com/m/uhBr8HWo_Z8AAAAd/poddhunne-bavers-gallu-yekkuvipoyaru-brahmi.gif"; // replace with your image
+    valentineImg.src = "https://media.tenor.com/2bw-Zzp-mTMAAAAm/bear-hug.webp"; // replace with your image
     valentineImg.style.position = "fixed";
-    valentineImg.style.top = "100px";    
-    valentineImg.style.left = "100px";   
-    valentineImg.style.width = "calc(100% - 200px)";  // full width minus left+right gap
-    valentineImg.style.height = "calc(100% - 200px)"; // full height minus top+bottom gap
-    valentineImg.style.objectFit = "cover";
+    valentineImg.style.top = "50%";
+    valentineImg.style.left = "50%";
+    valentineImg.style.transform = "translate(-50%, -50%)"; // center the image
+    valentineImg.style.maxWidth = "calc(100% - 200px)"; // 100px gap on left & right
+    valentineImg.style.maxHeight = "calc(100% - 200px)"; // 100px gap on top & bottom
     valentineImg.style.zIndex = "9999";
     valentineImg.style.opacity = "0";
     valentineImg.style.transition = "opacity 1s";
